@@ -1,0 +1,6 @@
+{
+  "name": "GeoMine AI",
+  "description": "AI Powered Geological & Mining Report Intelligence Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
